@@ -1,0 +1,13 @@
+{
+  "model_name": "Random Forest Classifier",
+  "model_file": "random_forest.joblib",
+  "preprocessing": "MinMaxScaler (min_max_scaler.joblib), fitted on the training set only",
+  "trained_on": "SMOTE-balanced training set (Assignment 1)",
+  "selected_because": "Best accuracy, precision and recall among the 3 models in Assignment 1",
+  "test_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "target": "diabetes (0 = non-diabetic, 1 = diabetic)"
+}
